@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact EVERYTHING STORE for questions and support.">
+    <title>Contact Us - EVERYTHING STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 align="center">EVERYTHING STORE</h1>
+        <p align="center">Everything You Need in One Place</p>
+
+        <hr>
+
+        <nav align="center">
+            <a href="index.html">Home</a> |
+            <a href="products.html">Products</a> |
+            <a href="categories.html">Categories</a> |
+            <a href="about.html">About Us</a> |
+            <a href="contact.html" aria-current="page">Contact Us</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <main>
+
+        <h2 align="center">Contact Us</h2>
+
+        <p align="center">
+            We are happy to hear from you!
+            Please fill out the form below.
+        </p>
+
+        <hr>
+
+        <form id="contactForm" novalidate>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name"
+                placeholder="Enter your full name" required>
+            <small id="nameError"></small>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+            <small id="emailError"></small>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                placeholder="Enter your phone number">
+            <br><br>
+
+            <label for="subject">Subject:</label><br>
+            <select id="subject" name="subject">
+                <option>General Inquiry</option>
+                <option>Product Question</option>
+                <option>Order Problem</option>
+                <option>Complaint</option>
+            </select>
+
+            <br><br>
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message"
+                rows="6" cols="40"
+                placeholder="Write your message here..."
+                required></textarea>
+            <small id="messageError"></small>
+
+            <br><br>
+
+            <button type="submit">Send Message</button>
+            <button type="reset">Clear Form</button>
+
+            <p id="successMessage"></p>
+
+        </form>
+
+        <hr>
+
+        <h2>Our Contact Information</h2>
+
+        <p>Email: everythingstore@gmail.com</p>
+        <p>Phone: +20 100 000 0000</p>
+        <p>Working Hours: Saturday - Thursday</p>
+
+    </main>
+
+    <hr>
+
+    <footer align="center">
+        <h3>EVERYTHING STORE</h3>
+        <p>Everything You Need in One Place</p>
+        <p>Copyright © 2026 EVERYTHING STORE</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
